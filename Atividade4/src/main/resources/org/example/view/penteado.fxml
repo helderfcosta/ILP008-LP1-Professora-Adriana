@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.FlowPane?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.controller.PenteadoController">
+   <padding>
+      <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+   </padding>
+   <children>
+      <Label style="-fx-font-size: 18px; -fx-font-weight: bold;" text="Penteados" />
+      <GridPane hgap="10.0" vgap="8.0">
+         <children>
+            <Label text="Estilo" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtEstilo" prefWidth="280.0" promptText="Ex.: Liso" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Label text="Comprimento (cm)" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtComprimento" prefWidth="280.0" promptText="Ex.: 30" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <Label text="Cor" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="txtCor" prefWidth="280.0" promptText="Ex.: preto" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+         </children>
+      </GridPane>
+      <FlowPane hgap="10.0" vgap="8.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#cadastrar" text="Cadastrar (Create)" />
+            <Button mnemonicParsing="false" onAction="#listar" text="Listar (Read)" />
+            <Button mnemonicParsing="false" onAction="#atualizar" text="Atualizar (Update)" />
+            <Button mnemonicParsing="false" onAction="#excluir" text="Excluir (Delete)" />
+            <Button mnemonicParsing="false" onAction="#limpar" text="Limpar campos" />
+         </children>
+      </FlowPane>
+      <Label text="Registros do banco (clique em um item para editar ou excluir):" />
+      <ListView fx:id="lvPenteado" prefHeight="200.0" />
+      <Label fx:id="lblMensagem" style="-fx-font-weight: bold;" wrapText="true" />
+   </children>
+</VBox>

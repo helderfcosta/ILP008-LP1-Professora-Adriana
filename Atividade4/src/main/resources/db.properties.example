@@ -1,0 +1,1 @@
+db.url=jdbc:postgresql://HOST_DO_SUPABASE:5432/postgres?user=USUARIO_DO_SUPABASE&password=SENHA_DO_BANCO&prepareThreshold=0
